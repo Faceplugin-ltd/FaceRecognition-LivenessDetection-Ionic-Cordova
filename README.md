@@ -107,14 +107,10 @@ Place it **before** adding the plugin to a platform.
 **[Download from the iOS release](https://github.com/Faceplugin-ltd/FaceRecognition-LivenessDetection-iOS/releases/tag/latest)**
 
 ```text
-FacePlugin/src/ios/Frameworks/
-├── facerecognitionsdk.framework
-├── FacePluginSDK.framework
-├── FacePPlugin.framework       (the FacePlugin xcframework ios-arm64 slice)
-└── FaceDetect.framework
+FacePlugin/src/ios/Frameworks/facerecognitionsdk.xcframework
 ```
 
-Device arm64 only.
+Device arm64 only. Copy `facerecognitionsdk.xcframework` into that folder.
 
 ### iOS signing (macOS)
 

@@ -63,10 +63,7 @@
     <source-file src="src/ios/FaceRecognitionSdkPlugin.swift" />
     <source-file src="src/ios/FolderImages.swift" />
     <framework src="UniformTypeIdentifiers.framework" />
-    <framework src="src/ios/Frameworks/facerecognitionsdk.framework" custom="true" embed="true" link="true" />
-    <framework src="src/ios/Frameworks/FacePluginSDK.framework" custom="true" embed="true" link="true" />
-    <framework src="src/ios/Frameworks/FacePPlugin.framework" custom="true" embed="true" link="true" />
-    <framework src="src/ios/Frameworks/FaceDetect.framework" custom="true" embed="true" link="true" />
+    <framework src="src/ios/Frameworks/facerecognitionsdk.xcframework" embed="true" />
     <framework src="UIKit.framework" />
     <framework src="AVFoundation.framework" />
     <framework src="libc++.tbd" />

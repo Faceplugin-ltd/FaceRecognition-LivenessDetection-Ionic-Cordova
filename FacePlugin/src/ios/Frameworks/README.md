@@ -1,12 +1,9 @@
 # iOS frameworks
 
-Same runtimes as `Face-Recognition-LivenessDetection-iOS`. Place:
+Same engine as `Face-Recognition-LivenessDetection-iOS`. Place:
 
-- `facerecognitionsdk.framework`
-- `FacePluginSDK.framework` (ios-arm64 slice)
-- `FacePPlugin.framework` (from FacePlugin.xcframework)
-- `FaceDetect.framework`
+- `facerecognitionsdk.xcframework`
 
-Copy from the iOS app repo (or its xcframework `ios-arm64` slices). Device arm64 only.
+Copy it from the iOS app repo. Device arm64 only.
 
 iOS bundle id: `com.faceplugin.facerecognition.app`.

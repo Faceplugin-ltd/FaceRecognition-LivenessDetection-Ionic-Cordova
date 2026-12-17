@@ -102,7 +102,7 @@ sign_one() {
   /usr/bin/codesign --force --sign "\$ID" --timestamp=none "\$fw"
 }
 signed=0
-for name in facerecognitionsdk FacePluginSDK FacePPlugin FaceDetect; do
+for name in facerecognitionsdk; do
   fw="\$DEST/\$name.framework"
   if [ -d "\$fw" ]; then
     sign_one "\$fw"
@@ -248,12 +248,9 @@ function syncPluginFrameworks(projectRoot) {
     if (!fs.existsSync(destRoot)) continue;
     for (const name of [
       'facerecognitionsdk',
-      'FacePluginSDK',
-      'FacePPlugin',
-      'FaceDetect',
     ]) {
-      const src = path.join(srcRoot, `${name}.framework`);
-      const dest = path.join(destRoot, `${name}.framework`);
+      const src = path.join(srcRoot, `${name}.xcframework`);
+      const dest = path.join(destRoot, `${name}.xcframework`);
       if (!fs.existsSync(src)) continue;
       fs.rmSync(dest, { recursive: true, force: true });
       fs.cpSync(src, dest, { recursive: true });

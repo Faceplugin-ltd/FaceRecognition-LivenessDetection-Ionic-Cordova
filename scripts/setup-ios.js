@@ -18,7 +18,7 @@ const frameworks = path.join(
   'src',
   'ios',
   'Frameworks',
-  'facerecognitionsdk.framework'
+  'facerecognitionsdk.xcframework'
 );
 
 function run(cmd) {
@@ -28,7 +28,7 @@ function run(cmd) {
 
 if (!fs.existsSync(frameworks)) {
   console.error(
-    'Missing FacePlugin/src/ios/Frameworks/facerecognitionsdk.framework\n' +
+    'Missing FacePlugin/src/ios/Frameworks/facerecognitionsdk.xcframework\n' +
       'Download the iOS runtimes (see README → Get the runtimes) and place them there.'
   );
   process.exit(1);
